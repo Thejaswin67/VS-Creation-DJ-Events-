@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&display=swap');
+
+/* EQ loader bar animation */
+@keyframes eqLoaderBar {
+  0%, 100% { transform: scaleY(0.3); }
+  50%       { transform: scaleY(1); }
+}
+
+/* cursor ring active expansion */
+.cursor-ring-active {
+  width: 52px !important;
+  height: 52px !important;
+  border-color: #F3B982 !important;
+  background: rgba(243, 185, 130, 0.1) !important;
+}

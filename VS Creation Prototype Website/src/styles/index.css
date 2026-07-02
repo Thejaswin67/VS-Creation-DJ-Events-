@@ -1,0 +1,52 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* Custom animations and styles for VS Creation DJ Events */
+@keyframes gradient {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient 3s ease infinite;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #131C25;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #F3B982, #E1F2F0);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(to bottom, #E1F2F0, #F3B982);
+}
+
+/* Selection color */
+::selection {
+  background-color: #F3B982;
+  color: #131C25;
+}
+
+::-moz-selection {
+  background-color: #F3B982;
+  color: #131C25;
+}
